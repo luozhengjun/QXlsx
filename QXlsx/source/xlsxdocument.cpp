@@ -524,7 +524,7 @@ bool DocumentPrivate::saveCsv(QString mainCSVFileName) const
         // TODO:
         //  (1) save as csv file name (using { mainCSVFileName + strSheetName })
 
-        QString csvFileName = mainCSVFileName + u'_' + strSheetName + QLatin1String(".csv");
+        QString csvFileName = mainCSVFileName + QLatin1String("_") + strSheetName + QLatin1String(".csv");
         QFile csvFile(csvFileName);
         if (!csvFile.open(QIODevice::WriteOnly)) {
             continue;

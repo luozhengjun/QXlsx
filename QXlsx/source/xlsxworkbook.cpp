@@ -617,7 +617,7 @@ bool Workbook::loadFromXmlFile(QIODevice *device)
                     // const QString fullPath = QDir::cleanPath(splitPath(strFilePath).constFirst()
                     // + QLatin1String("/") + relationship.target);
                     const auto parts = splitPath(strFilePath);
-                    QString fullPath = QDir::cleanPath(parts.first() + u'/' + relationship.target);
+                    QString fullPath = QDir::cleanPath(parts.first() + QLatin1String("/") + relationship.target);
 
                     sheet->setFilePath(fullPath);
                 }
